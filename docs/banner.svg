@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
+<title id="title">CardPress · Oncilla Print Room</title><desc id="desc">Graphite workbench and an original fan of paper index cards, with a row of optical calibration marks.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#304045" stroke-width="1"/></pattern></defs>
+<rect width="1280" height="340" fill="#121e23"/><rect x="767" width="513" height="340" fill="#1b2b30"/><rect x="767" width="513" height="340" fill="url(#grid)"/><g stroke="#48605f" fill="none"><path d="M28 52V28h24m1176 0h24v24M28 286v27h24m1176 0h24v-27"/><path d="M49 260h580M767 0v340"/></g>
+<g fill="#b5cec1"><rect x="53" y="59" width="30" height="2"/><text x="96" y="65" font-family="monospace" font-size="16" letter-spacing="3">ONCILLA / PRINT ROOM</text></g>
+<text x="49" y="168" fill="#eeefdf" font-family="Georgia,serif" font-size="91" letter-spacing="-5.5">CardPress<tspan fill="#a5ceb0">.</tspan></text>
+<text x="54" y="216" fill="#c1cdc4" font-family="Arial,sans-serif" font-size="23">A duplex print studio for study cards.</text>
+<g font-family="monospace" font-size="13" letter-spacing="1.8" fill="#a7bdb5"><text x="54" y="290">A4 / LETTER</text><text x="226" y="290">LOCAL FIRST</text><text x="416" y="290">FRONT ↔ BACK</text></g>
+<g transform="translate(822 53) rotate(-8 173 110)"><rect x="0" y="0" width="326" height="210" rx="3" fill="#84a299" stroke="#c5dac4"/><path d="M19 27h287M19 182h287" stroke="#4b6a61"/></g>
+<g transform="translate(860 68) rotate(5 164 105)"><rect width="327" height="210" rx="3" fill="#eae8d7" stroke="#ced5c2"/><g stroke="#516c60"><path d="M16 34h294m-294 139h294" /><path d="M20 160h56m-56-60h29" opacity=".22"/></g>
+<g fill="#344c42" font-family="monospace" font-size="10" letter-spacing="1"><text x="18" y="25">OPTICS / FIELD NOTES</text><text x="272" y="25">Nº 01</text><text x="18" y="192">FRONT</text><text x="244" y="192">CP / 01</text></g>
+<text x="20" y="112" font-family="Georgia,serif" font-size="35" fill="#20362e">What is light?</text></g>
+<g transform="translate(789 18)" fill="none" stroke="#8cae9c"><path d="M0 11h22m-11-11v22"/><circle cx="11" cy="11" r="6"/></g><text x="1058" y="319" fill="#9ab4a9" font-family="monospace" font-size="11" letter-spacing="1.8">REGISTRATION / 01</text>
+</svg>

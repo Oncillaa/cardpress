@@ -1,0 +1,17 @@
+{
+  "name": "cardpress",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local print studio for legible, duplex study cards",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "check": "node --check src/core.mjs && node --check src/print.mjs && node --check src/locale.mjs && node --check src/app.mjs && node --check server.mjs && node --check tools/build-portable.mjs",
+    "portable": "node tools/build-portable.mjs"
+  }
+}

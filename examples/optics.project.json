@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "title": "Optics · field notes",
+  "layout": {
+    "paper": "A4",
+    "stock": "pocket",
+    "margin": 10,
+    "gutter": 3,
+    "flip": "long",
+    "marks": true,
+    "numbers": true
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "front": "What is exposure?",
+      "back": "The light the camera’s sensor collects during a shot. Exposure time and aperture determine how much reaches it.",
+      "tag": "Light"
+    },
+    {
+      "id": "c2",
+      "front": "What does shutter speed change?",
+      "back": "A slow shutter records movement as blur. A short exposure can freeze movement.",
+      "tag": "Motion"
+    },
+    {
+      "id": "c3",
+      "front": "Why open the aperture?",
+      "back": "A wider opening lets more light through and can reduce depth of field.",
+      "tag": "Aperture"
+    },
+    {
+      "id": "c4",
+      "front": "What is focal length?",
+      "back": "For the same sensor size and camera position, a longer focal length gives a narrower angle of view.",
+      "tag": "Lens"
+    },
+    {
+      "id": "c5",
+      "front": "What does a diffuser do?",
+      "back": "It spreads light across a larger apparent source, often making shadow edges softer.",
+      "tag": "Light"
+    },
+    {
+      "id": "c6",
+      "front": "What is white balance?",
+      "back": "An adjustment that makes a neutral subject look neutral under a chosen light source.",
+      "tag": "Colour"
+    },
+    {
+      "id": "c7",
+      "front": "Why shoot a test frame?",
+      "back": "Check framing, sharpness and exposure before starting a sequence.",
+      "tag": "Practice"
+    },
+    {
+      "id": "c8",
+      "front": "What is negative space?",
+      "back": "Relatively quiet space around the subject that helps the eye read the composition.",
+      "tag": "Composition"
+    },
+    {
+      "id": "c9",
+      "front": "What is clipping?",
+      "back": "Highlights or shadows have reached a recording limit. Texture can be lost.",
+      "tag": "Exposure"
+    }
+  ]
+}
