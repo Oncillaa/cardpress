@@ -1,3 +1,5 @@
+![CardPress — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+
 <p align="center"><img src="docs/banner.svg" alt="CardPress: локальная мастерская двусторонних учебных карточек" width="100%"></p>
 
 **[Открыть приложение онлайн →](https://oncillaa.github.io/apps/cardpress/)** · [Скачать](https://github.com/Oncillaa/cardpress/releases) · [Все 15 без установки](https://github.com/Oncillaa/oncilla-offline-studio/releases/tag/v1.1.0)

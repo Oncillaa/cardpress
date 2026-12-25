@@ -1,3 +1,5 @@
+![CardPress — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+
 <p align="center"><img src="docs/banner.svg" alt="CardPress: a local duplex print studio for study cards" width="100%"></p>
 
 **[Open the app online →](https://oncillaa.github.io/apps/cardpress/)** · [Downloads](https://github.com/Oncillaa/cardpress/releases) · [All 15 portable tools](https://github.com/Oncillaa/oncilla-offline-studio/releases/tag/v1.1.0)
