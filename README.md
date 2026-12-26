@@ -1,4 +1,4 @@
-![CardPress — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+![CardPress · ONCILLA Night Lab](docs/brand/cover.jpg)
 
 <p align="center"><img src="docs/banner.svg" alt="CardPress: a local duplex print studio for study cards" width="100%"></p>
 

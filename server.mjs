@@ -13,6 +13,8 @@ if (
 const files = new Map([
   ["index.html", "text/html"],
   ["styles.css", "text/css"],
+  ["assets/rainline-hero.jpg", "image/jpeg"],
+  ["assets/rainline-loop.webp", "image/webp"],
   ["assets/mark.svg", "image/svg+xml"],
   ...["app", "core", "print", "locale"].map((v) => [
     "src/" + v + ".mjs",
